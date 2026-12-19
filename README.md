@@ -40,7 +40,7 @@ Total: **201,495** lines of code across **389** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 18,305 · **Forks**: 2,276 · **Open issues**: 740 · **Contributors**: 61
+- **Stars**: 18,301 · **Forks**: 2,276 · **Open issues**: 740 · **Contributors**: 61
 
 ## Totals (cumulative)
 
@@ -50,12 +50,12 @@ Total: **201,495** lines of code across **389** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 13 | 0 | 3 | 0 |
-| 90d | 2026-09-19 | 0 | 0 | 19 | 0 | 4 | 0 |
-| last180d | 2026-06-21 | 0 | 0 | 31 | 0 | 13 | 0 |
-| 360d | 2025-12-23 | 100 | 151 | 63 | 662 | 78 | 436 |
-| last720d | 2024-12-28 | 100 | 151 | 63 | 662 | 78 | 551 |
+| 30d | 2026-11-19 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-20 | 0 | 0 | 12 | 0 | 3 | 0 |
+| 90d | 2026-09-20 | 0 | 0 | 19 | 0 | 4 | 0 |
+| last180d | 2026-06-22 | 0 | 0 | 31 | 0 | 12 | 0 |
+| 360d | 2025-12-24 | 100 | 151 | 63 | 662 | 78 | 436 |
+| last720d | 2024-12-29 | 100 | 151 | 63 | 662 | 78 | 551 |
 
 ## Release assets
 
@@ -87,6 +87,10 @@ Total: **201,495** lines of code across **389** files in the top 5 languages.
 | [OpenFang_aarch64.app.tar.gz](https://github.com/RightNow-AI/openfang/releases/download/v0.6.9/OpenFang_aarch64.app.tar.gz) | 21.1 MiB | `native/linux/arm64` |
 | [OpenFang_x64.app.tar.gz](https://github.com/RightNow-AI/openfang/releases/download/v0.6.9/OpenFang_x64.app.tar.gz) | 23.7 MiB | `native/unknown` |
 
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/openfang). **4** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for openfang lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `openfang` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +100,4 @@ Install metadata for openfang lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:46:54Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:37:21Z._

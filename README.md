@@ -40,7 +40,7 @@ Total: **201,495** lines of code across **389** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 18,292 · **Forks**: 2,270 · **Open issues**: 740 · **Contributors**: 61
+- **Stars**: 18,290 · **Forks**: 2,269 · **Open issues**: 740 · **Contributors**: 61
 
 ## Totals (cumulative)
 
@@ -50,12 +50,12 @@ Total: **201,495** lines of code across **389** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 1 | 3 | 0 | 0 | 1 |
-| last60d | 2026-10-30 | 0 | 1 | 8 | 0 | 3 | 1 |
-| 90d | 2026-09-30 | 0 | 1 | 12 | 0 | 4 | 1 |
-| last180d | 2026-07-02 | 0 | 1 | 27 | 0 | 9 | 1 |
-| 360d | 2026-01-03 | 100 | 152 | 62 | 662 | 78 | 437 |
-| last720d | 2025-01-08 | 100 | 152 | 62 | 662 | 78 | 553 |
+| 30d | 2026-11-30 | 0 | 1 | 3 | 0 | 0 | 1 |
+| last60d | 2026-10-31 | 0 | 1 | 8 | 0 | 3 | 1 |
+| 90d | 2026-10-01 | 0 | 1 | 12 | 0 | 4 | 1 |
+| last180d | 2026-07-03 | 0 | 1 | 27 | 0 | 9 | 1 |
+| 360d | 2026-01-04 | 100 | 152 | 62 | 662 | 78 | 437 |
+| last720d | 2025-01-09 | 100 | 152 | 62 | 662 | 78 | 553 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for openfang lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:57:42Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:07:55Z._

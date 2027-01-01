@@ -40,22 +40,22 @@ x install openfang
 
 ## 流行度
 
-- **Star**: 18,287 · **Fork**: 2,270 · **开放 issue**: 740 · **贡献者**: 60
+- **Star**: 18,287 · **Fork**: 2,269 · **开放 issue**: 739 · **贡献者**: 60
 
 ## 累计统计
 
-- **发布数**: 100 · **已合并 PR**: 151 · **开放 PR**: 61 · **已关闭 issue**: 662 · **开放 issue**: 78 · **提交数**: 553
+- **发布数**: 100 · **已合并 PR**: 151 · **开放 PR**: 61 · **已关闭 issue**: 662 · **开放 issue**: 77 · **提交数**: 553
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 1 | 3 | 0 | 0 | 1 |
-| last60d | 2026-11-01 | 0 | 1 | 8 | 0 | 3 | 1 |
-| 90d | 2026-10-02 | 0 | 1 | 12 | 0 | 4 | 1 |
-| last180d | 2026-07-04 | 0 | 1 | 25 | 0 | 9 | 1 |
-| 360d | 2026-01-05 | 100 | 151 | 61 | 662 | 78 | 437 |
-| last720d | 2025-01-10 | 100 | 151 | 61 | 662 | 78 | 553 |
+| 30d | 2026-12-02 | 0 | 1 | 3 | 0 | 0 | 1 |
+| last60d | 2026-11-02 | 0 | 1 | 8 | 0 | 2 | 1 |
+| 90d | 2026-10-03 | 0 | 1 | 12 | 0 | 3 | 1 |
+| last180d | 2026-07-05 | 0 | 1 | 25 | 0 | 8 | 1 |
+| 360d | 2026-01-06 | 100 | 151 | 61 | 662 | 77 | 437 |
+| last720d | 2025-01-11 | 100 | 151 | 61 | 662 | 77 | 553 |
 
 ## Release 资产
 
@@ -87,6 +87,10 @@ x install openfang
 | [OpenFang_aarch64.app.tar.gz](https://github.com/RightNow-AI/openfang/releases/download/v0.6.9/OpenFang_aarch64.app.tar.gz) | 21.1 MiB | `native/linux/arm64` |
 | [OpenFang_x64.app.tar.gz](https://github.com/RightNow-AI/openfang/releases/download/v0.6.9/OpenFang_x64.app.tar.gz) | 23.7 MiB | `native/unknown` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/openfang) 上共有 **7** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
+
 ## 改进这些数据
 
 openfang 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `openfang` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -96,4 +100,4 @@ openfang 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:04:14Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:30:21Z._
